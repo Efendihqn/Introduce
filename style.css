@@ -1,0 +1,129 @@
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(320deg ,pink,lightyellow,lightgreen,cyan);
+  align-items: center;
+}
+
+.img-ependi {
+  height: 150px; 
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 15px white,0 0 15px #349,0 0 20px cyan;
+  border: 3px solid cyan;
+}
+
+.intro {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px cyan, 0 0 15px lightblue; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid lightblue;
+  background: rgba(255,255,255, 0.38);
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  backdrop-filter: blur(5.5px);
+}
+
+.intro-2 {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px cyan, 0 0 15px lightblue; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid lightblue;
+  background: rgba(255,255,255, 0.38);
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  backdrop-filter: blur(5.5px);
+  
+}
+
+.intro-3 {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px cyan, 0 0 15px lightblue; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid lightblue;
+  background: rgba(255,255,255, 0.38);
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  backdrop-filter: blur(5.5px);
+}
+
+.pengenalan {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px cyan, 0 0 15px lightblue; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid lightblue;
+  background: rgba(255,255,255, 0.38);
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  backdrop-filter: blur(5.5px);
+}
+
+a {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px cyan, 0 0 15px lightblue; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid lightblue;
+  backdrop-filter: blur(5.5px);
+  background: rgba(255,255,255,0.38);
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+a:hover {
+  border-radius: 15px;
+  box-shadow: 0 0 15px white, 0 0 15px lightyellow, 0 0 15px yellow; 
+  height: 100px;
+  width: 300px;
+  border: 3px solid yellow;
+  background: lightyellow;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 25px 20px;
+  padding: 10px;
+  backdrop-filter: blur(5.5px);
+  transition: .5s ease in out;
+  transition-delay: .3s;
+  text-decoration: none;
+  color: cyan;
+}
